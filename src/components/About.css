@@ -1,0 +1,277 @@
+
+.about {
+  background: #ffffff;
+  padding: 90px 0;
+}
+
+.section-padding {
+  scroll-margin-top: 85px;
+}
+
+/* Section Heading */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--text-dark);
+}
+
+.section-heading h2 span {
+  color: var(--primary);
+}
+
+.section-heading p {
+  color: var(--text-muted);
+  font-size: 15px;
+  margin-top: 12px;
+}
+
+/* Main Layout */
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 65px;
+  align-items: center;
+}
+
+/* Left Content */
+
+.about-content h3 {
+  font-size: 30px;
+  line-height: 1.4;
+  color: var(--text-dark);
+  margin-bottom: 22px;
+}
+
+.about-content h3 span {
+  color: var(--primary);
+}
+
+.about-content > p {
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+/* Highlights */
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.about-highlights div {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.about-highlights svg {
+  color: #16a36b;
+  flex-shrink: 0;
+}
+
+/* Connect Link */
+
+.about-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 30px;
+  transition: gap 0.3s ease;
+}
+
+.about-link:hover {
+  gap: 14px;
+}
+
+/* Right Cards */
+
+.about-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  border-color: #f4b18f;
+}
+
+.about-card-icon {
+  min-width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 13px;
+}
+
+.about-card h4 {
+  color: var(--primary);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 7px;
+}
+
+.about-card h3 {
+  font-size: 17px;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.about-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 9px;
+}
+
+.about-card span {
+  display: inline-block;
+  color: #13865c;
+  background: #e9fbf2;
+  padding: 6px 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-content {
+    max-width: 700px;
+  }
+
+  .about-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-card:last-child {
+    grid-column: span 2;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .about {
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .section-heading p {
+    font-size: 13px;
+  }
+
+  .about-content h3 {
+    font-size: 25px;
+  }
+
+  .about-content > p {
+    font-size: 14px;
+  }
+
+  .about-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card:last-child {
+    grid-column: auto;
+  }
+
+  .about-card {
+    padding: 20px;
+  }
+}
+
+.education-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.education-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.education-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.education-item h3 {
+  font-size: 15px;
+  color: var(--text-dark);
+  margin-bottom: 5px;
+}
+
+.education-item p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.education-item span {
+  display: inline-block;
+  color: #13865c;
+  background: #e9fbf2;
+  padding: 5px 9px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+}
