@@ -30,7 +30,7 @@ function Footer() {
             </a>
 
             <a
-              href="YOUR_LINKEDIN_URL"
+              href="https://www.linkedin.com/in/yashwanthg07/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
